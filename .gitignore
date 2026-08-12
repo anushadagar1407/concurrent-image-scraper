@@ -39,5 +39,5 @@ build/
 
 ### Generated Files ###
 downloaded-images/
+downloaded-images-test/
 metadata.csv
-``
